@@ -1,0 +1,27 @@
+# DoseKeep
+
+> DoseKeep is a free medication reminder for iPhone (iOS 17.0 or later), with one list for parents, kids and pets. Unlimited medications, a reminder that follows up when you forget, and a refill countdown. No account, no ads, no cloud, no subscription. Medications and doses stay on your iPhone. English, German and French. Made by one person. Not a medical device.
+
+## Key facts
+- Platform: iPhone, iOS 17.0 or later; no iPad, Android or Apple Watch app
+- Price: free to download and use; optional DoseKeep Plus, $9.99 once (US price); no subscription and no family plan
+- Free: unlimited medications, every reminder and its follow-up (30 minutes, and two hours if asked), profiles for people and pets with no limit, schedules including weekdays, every 1 to 30 days, cycles, courses, tapers and as-needed medicines, the refill countdown, widgets, a PDF summary of up to 90 days, full history as CSV, backup and restore
+- Plus: a medication list with a monthly check and Share or print, logging from Control Center, the Action button, Siri or an NFC sticker, history beyond 90 days, three more night skies
+- Profiles: "Me", "Someone I care for" or "A pet"; reminders say whose dose it is ("Mom: time for Metformin"); pets get their own voice ("Buddy needs Carprofen")
+- As-needed medicines: your own 24-hour limit and spacing; the app counts and asks once before an early dose; it never stops you
+- Late doses: an optional rule per medication (more than a few hours late means skip, never double); no advice about a specific medication
+- Optional alarm that rings even on silent (iOS 26 or later)
+- No sync, no caregiver alerts and no drug interaction checks; everything is on one iPhone; reminders need notifications allowed
+- Privacy: no account, no ads, no cloud; the app sends one thing, an anonymous count of how the Plus offer is used (can be switched off)
+- Not a medical device; gives no medical advice
+
+## Questions about medicines for parents, kids and pets
+- [Helping an aging parent remember their medications](https://nickminieri.github.io/dosekeep/medication-reminder-for-parents.html)
+- [Keeping track of your child's medicine](https://nickminieri.github.io/dosekeep/kids-medicine-tracker.html)
+- [Remembering your pet's medicine](https://nickminieri.github.io/dosekeep/pet-medication-reminder.html)
+- [One medication list for the whole family](https://nickminieri.github.io/dosekeep/family-medication-tracker.html)
+
+## Pages
+- [A free Medisafe alternative: an honest comparison](https://nickminieri.github.io/dosekeep/medisafe-alternative.html)
+- [Main page: support, terms, privacy](https://nickminieri.github.io/dosekeep/)
+- [App Store](https://apps.apple.com/app/id6783024511)

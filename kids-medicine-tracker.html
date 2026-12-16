@@ -1,0 +1,186 @@
+---
+layout: null
+title: "A medicine tracker for kids: doses, times and courses, free"
+description: "Log each dose of your child's medicine, see how many were given in the last 24 hours against the limit you set, and get reminders through a course that ends on its own. Free, no account."
+image: /icon.png
+lang: en
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A medicine tracker for kids: doses, times and courses, free</title>
+<meta name="apple-itunes-app" content="app-id=6783024511">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<style>main ul.dots { list-style:disc; padding-left:1.2em; } main ul.dots li { border-bottom:0; padding:5px 0; } main a { overflow-wrap:anywhere; }</style>
+{% seo title=false %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://nickminieri.github.io/dosekeep/kids-medicine-tracker.html",
+      "url": "https://nickminieri.github.io/dosekeep/kids-medicine-tracker.html",
+      "name": "A medicine tracker for kids: doses, times and courses, free",
+      "description": "Log each dose of your child's medicine, see how many were given in the last 24 hours against the limit you set, and get reminders through a course that ends on its own. Free, no account.",
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://nickminieri.github.io/dosekeep/#app"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Nick Minieri"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://nickminieri.github.io/dosekeep/#app",
+      "name": "DoseKeep",
+      "alternateName": "DoseKeep: Medication Reminder",
+      "operatingSystem": "iOS 17.0 or later",
+      "applicationCategory": "MedicalApplication",
+      "installUrl": "https://apps.apple.com/app/id6783024511",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free to download and use. Optional DoseKeep Plus: $9.99 once (US price), no subscription."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there an app to track my child's medicine doses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Add your child as a profile and add each medicine, on a schedule or as needed. Every dose you log is kept with its time, in a calendar and a history. Profiles are free, with no limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I keep track of when I last gave a medicine that's given as needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Add it as an as-needed medicine with the spacing and the 24-hour limit from the label or from your child's doctor or pharmacist. DoseKeep keeps count, says when your hours are up, and asks once before an early dose. It never stops you, and it does not know the right amount for your child."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it remind me through a course of medicine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mark the medication as a course and choose the day it ends. After that day, reminders stop and the medication archives itself, keeping its history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can both parents log doses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not from two phones. DoseKeep keeps the record on one iPhone and does not sync, so the record is complete only if every dose is logged on that phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it handle liquid medicine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A medication can be a liquid in mL, drops, a tablet, an inhaler and other forms, and a medicine taken several times a day can have a different amount at each time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a dose was missed or given late?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DoseKeep never gives advice about a specific medication. What it does: you can set a rule per medication, so more than a few hours late means skip, never double. Past that window, the tap asks instead of guessing: Skip, don't double, or I took it anyway. If you log a dose two hours late, it shows the one rule every leaflet agrees on: keep the next dose at its usual time, never double. Confirm the right window with your child's doctor or pharmacist."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it keep medicine names off the Lock Screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Discreet mode keeps medication names off your Lock Screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. DoseKeep is free to download and use, with no account and no ads. Unlimited medications, every reminder and its follow-up, profiles for people and pets with no limit, the refill countdown, the widgets, backup, your full history as a CSV and a PDF summary of up to 90 days are free. DoseKeep Plus is optional: one purchase of $9.99 in the US, never a subscription. It adds a medication list with a monthly check and Share or print, logging from Control Center, the Action button, Siri or an NFC sticker on the bottle, history beyond 90 days, and three more night skies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does DoseKeep tell me how much to give?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. DoseKeep helps you remember. It is not a medical device and does not give medical advice. Follow the instructions from your child's doctor and pharmacist."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="plain"><a class="brand" href="./"><img src="icon.png" alt="DoseKeep" width="44" height="44">DoseKeep</a></div>
+<main>
+  <h1>Keeping track of your child&#x27;s medicine</h1>
+  <p class="lede">One question comes up again and again with a sick child: when was the last dose? DoseKeep keeps each dose with its time. For a medicine given as needed, it counts the doses in the last 24 hours against the limit you set, says when your spacing is up, and asks once before an early dose. The limit and the spacing come from the label or from your child&#x27;s doctor or pharmacist; DoseKeep never gives dosing advice.</p>
+  <p><a class="badge" href="https://apps.apple.com/app/id6783024511"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a></p>
+
+  <h2 id="questions">Questions people ask</h2>
+  <h3>Is there an app to track my child&#x27;s medicine doses?</h3>
+  <p>Yes. Add your child as a profile and add each medicine, on a schedule or as needed. Every dose you log is kept with its time, in a calendar and a history. Profiles are free, with no limit.</p>
+  <h3>How do I keep track of when I last gave a medicine that&#x27;s given as needed?</h3>
+  <p>Add it as an as-needed medicine with the spacing and the 24-hour limit from the label or from your child&#x27;s doctor or pharmacist. DoseKeep keeps count, says when your hours are up, and asks once before an early dose. It never stops you, and it does not know the right amount for your child.</p>
+  <h3>Can it remind me through a course of medicine?</h3>
+  <p>Yes. Mark the medication as a course and choose the day it ends. After that day, reminders stop and the medication archives itself, keeping its history.</p>
+  <h3>Can both parents log doses?</h3>
+  <p>Not from two phones. DoseKeep keeps the record on one iPhone and does not sync, so the record is complete only if every dose is logged on that phone.</p>
+  <h3>Does it handle liquid medicine?</h3>
+  <p>Yes. A medication can be a liquid in mL, drops, a tablet, an inhaler and other forms, and a medicine taken several times a day can have a different amount at each time.</p>
+  <h3>What if a dose was missed or given late?</h3>
+  <p>DoseKeep never gives advice about a specific medication. What it does: you can set a rule per medication, so more than a few hours late means skip, never double. Past that window, the tap asks instead of guessing: Skip, don&#x27;t double, or I took it anyway. If you log a dose two hours late, it shows the one rule every leaflet agrees on: keep the next dose at its usual time, never double. Confirm the right window with your child&#x27;s doctor or pharmacist.</p>
+  <h3>Can it keep medicine names off the Lock Screen?</h3>
+  <p>Yes. Discreet mode keeps medication names off your Lock Screen.</p>
+  <h3>Is it free?</h3>
+  <p>Yes. DoseKeep is free to download and use, with no account and no ads. Unlimited medications, every reminder and its follow-up, profiles for people and pets with no limit, the refill countdown, the widgets, backup, your full history as a CSV and a PDF summary of up to 90 days are free. DoseKeep Plus is optional: one purchase of $9.99 in the US, never a subscription. It adds a medication list with a monthly check and Share or print, logging from Control Center, the Action button, Siri or an NFC sticker on the bottle, history beyond 90 days, and three more night skies.</p>
+  <h3>Does DoseKeep tell me how much to give?</h3>
+  <p>No. DoseKeep helps you remember. It is not a medical device and does not give medical advice. Follow the instructions from your child&#x27;s doctor and pharmacist.</p>
+
+  <h2 id="app">What DoseKeep does for this</h2>
+  <ul class="dots">
+    <li>A profile for each child, with its own medicines, reminders and history. A reminder for one medicine starts with your child&#x27;s name.</li>
+    <li>As-needed medicines counted against your own 24-hour limit and spacing, if you set them.</li>
+    <li>Courses that end on their own, keeping their history.</li>
+    <li>Liquids in mL, drops and other forms, with different amounts at different times.</li>
+    <li>A reminder at every dose time and one follow-up 30 minutes later if the dose isn&#x27;t logged.</li>
+    <li>A PDF summary of up to 90 days or a CSV of the full history to show the doctor.</li>
+  </ul>
+  <h2 id="not">What DoseKeep does not do</h2>
+  <ul class="dots">
+    <li>It is not a medical device. It gives no medical or dosing advice and does not check for drug interactions.</li>
+    <li>It does not sync between phones or alert a caregiver. Everything is on one iPhone.</li>
+    <li>It does not know whether a dose was really taken. It records what you tap.</li>
+    <li>Reminders depend on the iPhone&#x27;s notification settings, Focus modes, battery and clock, and can arrive late or not at all. Do not rely on the app as your only safeguard for a medication where a missed or doubled dose is dangerous.</li>
+    <li>It is an iPhone app for iOS 17.0 or later. There is no iPad, Android or Apple Watch app.</li>
+  </ul>
+
+  <p class="soft" style="margin-top:28px">Checked against the app and the App Store text on December 15, 2026 (version 2.20.0).</p>
+  <p class="soft">More questions: <a href="medication-reminder-for-parents.html">an aging parent</a> · <a href="pet-medication-reminder.html">pets</a> · <a href="family-medication-tracker.html">the whole family</a> · <a href="medisafe-alternative.html">A free Medisafe alternative</a> · <a href="./#support">Support</a> · <a href="./#privacy">Privacy</a></p>
+  <p class="soft">DoseKeep helps you remember. It is not a medical device and does not provide medical advice. Always follow the instructions from your doctor and pharmacist.</p>
+  <footer>© 2026 Nick Minieri · DoseKeep</footer>
+</main>
+</body>
+</html>
