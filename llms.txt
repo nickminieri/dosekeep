@@ -7,7 +7,7 @@
 - Price: free to download and use; optional DoseKeep Plus, $9.99 once (US price); no subscription and no family plan
 - Free: unlimited medications, every reminder and its follow-up (30 minutes, and two hours if asked), profiles for people and pets with no limit, schedules including weekdays, every 1 to 30 days, cycles, courses, tapers and as-needed medicines, the refill countdown, widgets, a PDF summary of up to 90 days, full history as CSV, backup and restore
 - Plus: a medication list with a monthly check and Share or print, logging from Control Center, the Action button, Siri or an NFC sticker, history beyond 90 days, three more night skies
-- Profiles: "Me", "Someone I care for" or "A pet"; reminders say whose dose it is ("Mom: time for Metformin"); pets get their own voice ("Buddy needs Carprofen")
+- Profiles: "Me", "Someone I care for" or "A pet"; a reminder for one person other than you says whose dose it is ("Mom: time for Metformin") unless discreet mode is on, and a shared reminder for different people names nobody; pets get their own voice ("Buddy needs Carprofen")
 - As-needed medicines: your own 24-hour limit and spacing; the app counts and asks once before an early dose; it never stops you
 - Late doses: an optional rule per medication (more than a few hours late means skip, never double); no advice about a specific medication
 - Optional alarm that rings even on silent (iOS 26 or later)
